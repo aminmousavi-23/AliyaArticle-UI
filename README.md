@@ -12,11 +12,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-20.19%2B_%7C_22.12%2B-3F8F3F?logo=nodedotjs&logoColor=white)
 
 </div>
-A frontend for the AliyaArticle platform, built with **React**, **TypeScript** and **Vite**.
-
-# AliyaArticle UI
-
-A clean, RTL-first (Persian) frontend for the AliyaArticle platform, built with **React**, **TypeScript** and **Vite**.
 
 ## Features
 
