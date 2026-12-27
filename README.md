@@ -1,3 +1,19 @@
+<div align="center">
+
+# AliyaArticle UI
+
+**A clean, RTL-first Persian interface for reading and writing articles.**
+
+![React](https://img.shields.io/badge/React-19-0891B2?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-strongly_typed-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-build-7c3aed?logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-routing-CA4245?logo=reactrouter&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-HTTP-D97706?logo=axios&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-20.19%2B_%7C_22.12%2B-3F8F3F?logo=nodedotjs&logoColor=white)
+
+</div>
+A frontend for the AliyaArticle platform, built with **React**, **TypeScript** and **Vite**.
+
 # AliyaArticle UI
 
 A clean, RTL-first (Persian) frontend for the AliyaArticle platform, built with **React**, **TypeScript** and **Vite**.
